@@ -1,0 +1,187 @@
+[
+    {
+        "id": 1,
+        "timestamp": "2026-06-02 12:55:26.615083",
+        "prediction": "AI_Result_1"
+    },
+    {
+        "id": 2,
+        "timestamp": "2026-06-02 12:55:28.615609",
+        "prediction": "AI_Result_2"
+    },
+    {
+        "id": 3,
+        "timestamp": "2026-06-02 12:55:30.615891",
+        "prediction": "AI_Result_3"
+    },
+    {
+        "id": 4,
+        "timestamp": "2026-06-02 12:55:32.616587",
+        "prediction": "AI_Result_4"
+    },
+    {
+        "id": 5,
+        "timestamp": "2026-06-02 12:55:34.616878",
+        "prediction": "AI_Result_5"
+    },
+    {
+        "id": 6,
+        "timestamp": "2026-06-02 12:55:36.618040",
+        "prediction": "AI_Result_6"
+    },
+    {
+        "id": 7,
+        "timestamp": "2026-06-02 12:55:38.618804",
+        "prediction": "AI_Result_7"
+    },
+    {
+        "id": 8,
+        "timestamp": "2026-06-02 12:55:40.622674",
+        "prediction": "AI_Result_8"
+    },
+    {
+        "id": 9,
+        "timestamp": "2026-06-02 12:55:42.625098",
+        "prediction": "AI_Result_9"
+    },
+    {
+        "id": 10,
+        "timestamp": "2026-06-02 12:55:44.625551",
+        "prediction": "AI_Result_10"
+    },
+    {
+        "id": 11,
+        "timestamp": "2026-06-02 12:55:46.625895",
+        "prediction": "AI_Result_11"
+    },
+    {
+        "id": 12,
+        "timestamp": "2026-06-02 12:55:48.626493",
+        "prediction": "AI_Result_12"
+    },
+    {
+        "id": 13,
+        "timestamp": "2026-06-02 12:55:50.627341",
+        "prediction": "AI_Result_13"
+    },
+    {
+        "id": 14,
+        "timestamp": "2026-06-02 12:55:52.628517",
+        "prediction": "AI_Result_14"
+    },
+    {
+        "id": 15,
+        "timestamp": "2026-06-02 12:55:54.629172",
+        "prediction": "AI_Result_15"
+    },
+    {
+        "id": 16,
+        "timestamp": "2026-06-02 12:55:56.630123",
+        "prediction": "AI_Result_16"
+    },
+    {
+        "id": 17,
+        "timestamp": "2026-06-02 12:55:58.630907",
+        "prediction": "AI_Result_17"
+    },
+    {
+        "id": 18,
+        "timestamp": "2026-06-02 12:56:00.631578",
+        "prediction": "AI_Result_18"
+    },
+    {
+        "id": 1,
+        "timestamp": "2026-06-02 12:56:46.815697",
+        "prediction": "AI_Result_1"
+    },
+    {
+        "id": 2,
+        "timestamp": "2026-06-02 12:56:48.815885",
+        "prediction": "AI_Result_2"
+    },
+    {
+        "id": 3,
+        "timestamp": "2026-06-02 12:56:50.816348",
+        "prediction": "AI_Result_3"
+    },
+    {
+        "id": 1,
+        "timestamp": "2026-06-02 12:57:43.215924",
+        "prediction": "AI_Result_1"
+    },
+    {
+        "id": 2,
+        "timestamp": "2026-06-02 12:57:45.216531",
+        "prediction": "AI_Result_2"
+    },
+    {
+        "id": 3,
+        "timestamp": "2026-06-02 12:57:47.218119",
+        "prediction": "AI_Result_3"
+    },
+    {
+        "id": 4,
+        "timestamp": "2026-06-02 12:57:49.219045",
+        "prediction": "AI_Result_4"
+    },
+    {
+        "id": 5,
+        "timestamp": "2026-06-02 12:57:51.219594",
+        "prediction": "AI_Result_5"
+    },
+    {
+        "id": 6,
+        "timestamp": "2026-06-02 12:57:53.219745",
+        "prediction": "AI_Result_6"
+    },
+    {
+        "id": 7,
+        "timestamp": "2026-06-02 12:57:55.221194",
+        "prediction": "AI_Result_7"
+    },
+    {
+        "id": 8,
+        "timestamp": "2026-06-02 12:57:57.221949",
+        "prediction": "AI_Result_8"
+    },
+    {
+        "id": 1,
+        "timestamp": "2026-06-05 20:25:22.599470",
+        "prediction": "AI_Result_1"
+    },
+    {
+        "id": 2,
+        "timestamp": "2026-06-05 20:25:24.600441",
+        "prediction": "AI_Result_2"
+    },
+    {
+        "id": 1,
+        "timestamp": "2026-06-06 21:45:15.416508",
+        "prediction": "AI_Result_1"
+    },
+    {
+        "id": 2,
+        "timestamp": "2026-06-06 21:45:17.417216",
+        "prediction": "AI_Result_2"
+    },
+    {
+        "id": 3,
+        "timestamp": "2026-06-06 21:45:19.417868",
+        "prediction": "AI_Result_3"
+    },
+    {
+        "id": 4,
+        "timestamp": "2026-06-06 21:45:21.418376",
+        "prediction": "AI_Result_4"
+    },
+    {
+        "id": 5,
+        "timestamp": "2026-06-06 21:45:23.418709",
+        "prediction": "AI_Result_5"
+    },
+    {
+        "id": 6,
+        "timestamp": "2026-06-06 21:45:25.419206",
+        "prediction": "AI_Result_6"
+    }
+]
